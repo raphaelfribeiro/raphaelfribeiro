@@ -7,22 +7,22 @@
 ╚═══════════════════════════════════════════════════════════════════╝
 ```
 
-![Status](https://img.shields.io/badge/SYSTEM_STATUS-OPERATIONAL-00FF00?style=for-the-badge&logo=terminal)
-![Location](https://img.shields.io/badge/LOCATION-BRAZIL_(REMOTE)-blue?style=for-the-badge)
-![Experience](https://img.shields.io/badge/ACTIVE_SERVICE-8%2B_YEARS-red?style=for-the-badge)
+![Status](https://img.shields.io/badge/System_Status-Operational-00FF00?style=for-the-badge&logo=terminal)
+![Location](https://img.shields.io/badge/Location_(remote)-blue?style=for-the-badge)
+![Experience](https://img.shields.io/badge/Active_Service-8%2B_YEARS-red?style=for-the-badge)
 
-> **PRIMARY MISSION:** Architect resilient distributed systems, high-performance C#/.NET backend APIs, and multi-agent AI workflows.
+> **Mission:** Architect resilient distributed systems, high-performance C#/.NET backend APIs, and multi-agent AI workflows.
 
 ---
 
 ### ⚡ TECHNICAL HARDWARE & SPECIFICATIONS
 
 ```
-[ BACKEND ] ──► C# │ .NET 8 │ ASP.NET Core │ EF Core │ Kotlin │ KMP │ Ktor
-[ ARCH    ] ──► DDD │ CQRS │ Clean Architecture │ Microservices │ Event-Driven
-[ AI/AGENTS] ──► Claude Code │ Multi-Agent Orchestration │ Context Engineering
-[ DATA    ] ──► PostgreSQL (PostGIS) │ SQL Server │ MongoDB │ Flyway
-[ CLOUD   ] ──► AWS │ Azure │ Docker │ Kubernetes (k3s) │ GitOps (FluxCD) │ CI/CD
+[ BACKEND   ] ──► C# │ .NET 8 │ ASP.NET Core │ EF Core │ Kotlin │ KMP │ Ktor
+[ ARCH      ] ──► DDD │ CQRS │ Clean Architecture │ Microservices │ Event-Driven
+[ AI/AGENTS ] ──► Claude Code │ Multi-Agent Orchestration │ Context Engineering
+[ DATA      ] ──► PostgreSQL (PostGIS) │ SQL Server │ MongoDB │ Flyway
+[ CLOUD     ] ──► AWS │ Azure │ Docker │ Kubernetes (k3s) │ GitOps (FluxCD) │ CI/CD
 ```
 
 ---
